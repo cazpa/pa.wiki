@@ -5,8 +5,7 @@ You can find useful links to teaching material and other PA-related writings dow
 
 
 ## Table of Contents
-1. Game Concept
-2. How to use Git
-3. Teaching materials
-   1. GitHub
-   1. For developers
+1. [Game Concept](https://github.com/cazpa/pa/wiki/Game-Concept)
+2. [Teaching materials](https://github.com/cazpa/pa/wiki/Teaching-material)
+   1. [GitHub](https://github.com/cazpa/pa/wiki/Teaching-material)
+   1. [For developers](https://github.com/cazpa/pa/wiki/Teaching-material)
