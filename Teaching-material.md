@@ -10,4 +10,4 @@ To learn more about how to use and control GitHub, it is recommended that you re
 There are many useful videos and documents across the web to help you get orientated with the DE of our choice and its language:
 
 **YouTube:**
-1. [HeartBeast](https://www.youtube.com/playlist?list=PL9FzW-m48fn2jlBu_0DRh7PvAt-GULEmd)
+1. [HeartBeast: 2D Platform Game series](https://www.youtube.com/playlist?list=PL9FzW-m48fn2jlBu_0DRh7PvAt-GULEmd)
