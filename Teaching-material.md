@@ -11,3 +11,4 @@ There are many useful videos and documents across the web to help you get orient
 
 **YouTube:**
 1. [HeartBeast: 2D Platform Game series](https://www.youtube.com/playlist?list=PL9FzW-m48fn2jlBu_0DRh7PvAt-GULEmd)
+2. [fornclake: Godot 3.0 Zelda-like Tutorial](https://www.youtube.com/watch?v=4CLvL05Av6g&list=PLv0bAfkzWSiY4d_FJlQTlFOZh34nrlJZY)
