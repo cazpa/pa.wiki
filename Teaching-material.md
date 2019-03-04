@@ -6,6 +6,13 @@ To learn more about how to use and control GitHub, it is recommended that you re
 4. [Forking Projects](https://guides.github.com/activities/forking/)
 5. [Mastering Issues](https://guides.github.com/features/issues/)
 
+### Renaming a branch
+```
+git branch -m old_branch new_branch         # Rename branch locally    
+git push origin :old_branch                 # Delete the old branch    
+git push --set-upstream origin new_branch   # Push the new branch, set local branch to track the new remote
+```
+
 # For developers
 There are many useful videos and documents across the web to help you get orientated with the DE of our choice and its language:
 
